@@ -5,6 +5,8 @@ const userSchema = new schema({
     name: String,
     email: String,
     password: String,
+    verified: Boolean,
+    role: { type: String, default: 'user' }
    
 });
 
